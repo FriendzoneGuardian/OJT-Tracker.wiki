@@ -13,5 +13,11 @@ The **OJT-Tracker** (by FriendzoneGuardian) is a premium, high-performance tool 
 - [🛞 Deployment Guide](Deployment-Guide.md): Technical steps for "On Wheels" setup.
 - [🛠️ Technical Reference](Technical-Reference.md): For the Vibecoders and AI Agents (Agent-Friendly!).
 
+## ⚡ Quick Resume
+Already installed? Here is how to get back into the flow:
+- **Windows**: `venv\Scripts\activate && python app.py`
+- **Mac/Linux**: `source venv/bin/activate && python app.py`
+- **Lazy Mode**: Double-click `run.bat`.
+
 ---
-*Version: 1.2.0 | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
+*Version: 1.2.3 | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
