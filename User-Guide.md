@@ -23,3 +23,9 @@ Use the **Calendar Icon** to manage non-working dates:
 - **Holidays**: Shared national dates (Auto-cleans when past).
 - **Exclusions**: Personal skip-dates (Sick days, personal leaves).
 - **Pagination**: Use the search and page controls to manage large lists.
+
+## 🚪 Closing & Re-opening
+To stop the app, press `Ctrl+C` in your terminal. To restart it:
+- **Windows**: `venv\Scripts\activate && python app.py`
+- **Mac/Linux**: `source venv/bin/activate && python app.py`
+- **Lazy Mode**: Just use `run.bat`.

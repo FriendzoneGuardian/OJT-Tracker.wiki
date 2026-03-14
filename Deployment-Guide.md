@@ -3,7 +3,7 @@
 The OJT-Tracker follows the **"On Wheels" philosophy**: it should be portable, self-contained, and require zero system-wide installation once bundled.
 
 ## 📦 Running the Standalone EXE
-If you received the `FriendzoneGuardian-OJT-Tracker-v1.2.0.exe`:
+If you received the `FriendzoneGuardian-OJT-Tracker-v1.2.3.exe`:
 1. Simply double-click to run.
 2. It will create a `data/` folder in the same directory.
 3. **Important**: Your database and charts are stored in that `data/` folder. Keep the EXE and the Folder together if you move machines!

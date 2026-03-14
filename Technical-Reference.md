@@ -14,6 +14,8 @@ We maintain specialized documentation to help AI assistants understand the "vibe
 
 ## 🚀 Local Setup
 ```bash
+git clone https://github.com/FriendzoneGuardian/OJT-Tracker.git
+cd OJT-Tracker
 python -m venv venv
 # Windows
 venv\Scripts\activate
