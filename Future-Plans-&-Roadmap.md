@@ -43,5 +43,11 @@ This page tracks the "Shelved" and "Upcoming" concepts for the OJT-Tracker. Thes
 - **Concept**: A high-level timeline view of the entire OJT journey.
 - **Features**: Drag-and-drop future milestones to see how they impact the trajectory.
 
+### 9. Automated Task-Completion Predictions 📉
+- **Concept**: AI that predicts which day you will finish a specific task based on historical complexity and "render speed".
+
+### 10. Internship Daily Journaling 📖
+- **Concept**: Markdown-based journal entries for each shift to document learning outcomes for official academic reports.
+
 ---
 *Roadmap curated by FriendzoneGuardian. Subject to change based on vibes and user demand.*
