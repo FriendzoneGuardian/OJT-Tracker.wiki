@@ -28,3 +28,9 @@ Use the **Calendar Icon** to manage non-working dates:
 To stop the app, simply **close the window** like any professional piece of software. 
 - **To Restart**: Open your terminal in the `OJT-Tracker` folder and run `npm start`.
 - **Note**: The backend (Flask) shuts down automatically when you close the Electron shell. No more terminal wrestling!
+
+## 🕰️ Temporal Archives (v1.4.0)
+Located inside **Settings**, the Temporal Archives suite provides:
+- **Database Snapshotting**: Create a timestamped backup of your entire history in `data/snapshots/`.
+- **Merge Legacy History**: Import and merge your logs from legacy `.db` backups, Excel files, or CSVs. The wizard intelligently skips duplicates!
+- **Multi-Export**: The **Export** button now supports **Excel**, **CSV (Raw Data)**, and **Text (Summary)**.

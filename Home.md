@@ -21,4 +21,5 @@ Already installed? Just run:
 - **What it does**: Automatically wakes up the Flask backend and flips on the Electron shell in one go.
 
 ---
-*Version: 1.3.1 | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
+---
+*Version: 1.4.0 | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*

@@ -31,3 +31,8 @@ npm start
 
 ## 📊 Logic: Projecting the End Date
 The logic resides in `app.py` under the `get_stats()` endpoint. It uses an iterative `while` loop that increments `timedelta(days=1)` and validates each day against the `Settings` model's weekend toggles and the `Holiday`/`ExcludedDate` tables.
+
+## 📡 v1.4.0 API Extension
+- `/api/export/multi?format=[xlsx|csv|txt]`: Unified export engine.
+- `/api/snapshot`: (POST) Triggers a `shutil` copy of the DB.
+- `/api/import`: (POST) Handles multipart file uploads for merging logic.
