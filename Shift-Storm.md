@@ -1,6 +1,6 @@
-# 🍳 Kitchen Nightmares: The OJT Setup Guide
+# 🌩️ Shift Storm: The OJT Setup Ordeal
 
-Listen up, you **DOUGHNUT**! If you want to track your hours properly and not serve me a plate of **RAVVVVW** data, follow these steps exactly. If you mess this up, you're an **IDIOT SANDWICH**!
+Listen up, you **DOUGHNUT**! If you want to track your hours properly and not serve me a plate of **RAVVVVW** data during this **SHIFT STORM**, follow these steps exactly. If you mess this up, you're an **IDIOT SANDWICH**!
 
 ---
 

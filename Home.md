@@ -12,8 +12,8 @@ The **OJT-Tracker** (by FriendzoneGuardian) is a premium, high-performance tool 
 - [📖 User Guide](User-Guide.md): Master the interface and tracking logic.
 - [🛞 Deployment Guide](Deployment-Guide.md): Technical steps for "Shell-Shocked" setup.
 - [🛠️ Technical Reference](Technical-Reference.md): For the Vibecoders and AI Agents (Agent-Friendly!).
-- [🍳 Kitchen Nightmares Guide](Kitchen-Nightmares.md): **READ THIS IF YOU ARE A DOUGHNUT** (Gordon Ramsay Edition).
-- [🌶️ Kitchen Nightmares FAQ](Kitchen-Nightmares-FAQ.md): **SPICY FAQ** (Selective Language Disclaimer).
+- [🌩️ Shift Storm Guide](Shift-Storm.md): **READ THIS IF YOU ARE A DOUGHNUT** (The Setup Ordeal).
+- [🌶️ Shift Storm FAQ](Shift-Storm-FAQ.md): **SPICY FAQ** (Selective Language Disclaimer).
 
 ## ⚡ Quick Resume
 Already installed? Just run:
