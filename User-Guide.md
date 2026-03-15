@@ -25,7 +25,6 @@ Use the **Calendar Icon** to manage non-working dates:
 - **Pagination**: Use the search and page controls to manage large lists.
 
 ## 🚪 Closing & Re-opening
-To stop the app, press `Ctrl+C` in your terminal. To restart it:
-- **Windows**: `venv\Scripts\activate && python app.py`
-- **Mac/Linux**: `source venv/bin/activate && python app.py`
-- **Lazy Mode**: Just use `run.bat`.
+To stop the app, simply **close the window** like any professional piece of software. 
+- **To Restart**: Open your terminal in the `OJT-Tracker` folder and run `npm start`.
+- **Note**: The backend (Flask) shuts down automatically when you close the Electron shell. No more terminal wrestling!

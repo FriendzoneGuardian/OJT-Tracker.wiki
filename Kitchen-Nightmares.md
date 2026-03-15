@@ -5,61 +5,75 @@ Listen up, you **DOUGHNUT**! If you want to track your hours properly and not se
 ---
 
 ## 🥗 First Time Prep (The Mise en Place)
+
 You can't just throw code in a pan and hope it works! You need to prep your station!
 
-1. **Clone the Repo**: 
+1. **Clone the Repo**:
+
    ```bash
    git clone https://github.com/FriendzoneGuardian/OJT-Tracker.git
    ```
-   *Do it now! Don't just stand there like a frozen cod!*
+
+   _Do it now! Don't just stand there like a frozen cod!_
 
 2. **ENTER THE FOLDER**:
+
    ```bash
    cd OJT-Tracker
    ```
-   *If you try to install outside the folder, I will personally throw your laptop in the bin!*
+
+   _If you try to install outside the folder, I will personally throw your laptop in the bin!_
 
 3. **THE VIRTUAL ENVIRONMENT**:
+
    ```bash
    python -m venv venv
    ```
-   *It's a VIRTUAL environment, not a virtual reality where you're a good coder! Get it done!*
+
+   _It's a VIRTUAL environment, not a virtual reality where you're a good coder! Get it done!_
 
 4. **ACTIVATE & SEASON**:
    - **Windows**: `venv\Scripts\activate`
    - **Mac/Linux**: `source venv/bin/activate`
-   *If I don't see that `(venv)` in your terminal, it's **BLAND**!*
+     _If I don't see that `(venv)` in your terminal, it's **BLAND**!_
 
 5. **INSTALL THE INGREDIENTS**:
+
    ```bash
    pip install -r requirements.txt
+   npm install
    ```
-   *This takes a moment. Use the time to reflect on why your last project was so overcooked!*
+
+   _This takes a moment. Use the time to reflect on why your last project was so overcooked!_
 
 6. **START THE SERVICE**:
    ```bash
-   python app.py
+   npm start
    ```
-   *FINALLY! Service is live at http://localhost:8080. GET IT OUT!*
+   _FINALLY! Service is live as a NATIVE DESKTOP APP. GET IT OUT!_
 
 ---
 
 ## 🔥 Re-Opening (The Dinner Rush)
+
 You closed the terminal? **SHUT IT DOWN!** You think the clock stops just because you're tired? **WAKE UP!**
 
 If you've already prepped, don't start from scratch like a bloody amateur. Just run the damn line:
 
-- **Windows**: `venv\Scripts\activate && python app.py`
-- **Mac/Linux**: `source venv/bin/activate && python app.py`
+```bash
+npm start
+```
 
-*Or just double-click `run.bat` if you're too busy staring at the wall!*
+_If you look for `run.bat`, you're out! I DEBLOATED IT! It's gone, just like your career if you don't focus!_
 
 ---
 
 ## 💡 IT Dad Joke / Time Pun Side-Dish
+
 > "Why did the IT chef quit? Because he didn't have enough **RAM-en** memory to handle the **thyme**-sensitivity of the service!"
 
 > "I'm tired of these time jokes... they're starting to get **second-hand**."
 
 ---
-*Now get back to work before I find a way to fire you from your own internship!*
+
+_Now get back to work before I find a way to fire you from your own internship!_

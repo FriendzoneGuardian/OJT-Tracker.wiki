@@ -16,13 +16,17 @@ We maintain specialized documentation to help AI assistants understand the "vibe
 ```bash
 git clone https://github.com/FriendzoneGuardian/OJT-Tracker.git
 cd OJT-Tracker
+
+# Backend
 python -m venv venv
-# Windows
 venv\Scripts\activate
-# Install
 pip install -r requirements.txt
-# Run
-python app.py
+
+# Frontend
+npm install
+
+# Run (Sidecar Mode)
+npm start
 ```
 
 ## 📊 Logic: Projecting the End Date
