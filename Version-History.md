@@ -2,7 +2,7 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.5.0] Visual & Aesthetics (Latest)
+## [v1.5.0] Heat of the Moment (Latest)
 **Release Date**: March 16, 2026
 - **Temporal Heatmap**: Github-style intensity map for bird's-eye progress tracking.
 - **Chart Toggle**: Runtime switch between Heatmap and Bar Graph views.

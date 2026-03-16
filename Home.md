@@ -23,4 +23,4 @@ Already installed? Just run:
 
 ---
 ---
-*Version: 1.4.0 | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
+*Version: 1.5.0 "Heat of the Moment" | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
