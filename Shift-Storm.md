@@ -64,6 +64,8 @@ If you've already prepped, don't start from scratch like a bloody amateur. Just 
 npm start
 ```
 
+_v1.6.8 Update: I've added **COLD START BRAINS** to this app. It finds the `venv` itself now! You don't even have to activate it if you're lazy! But if you like to do things the hard way, use powershell!_
+
 _If you look for `run.bat`, you're out! I DEBLOATED IT! It's gone, just like your career if you don't focus!_
 
 ---

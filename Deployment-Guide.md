@@ -11,7 +11,7 @@ If you built the app using `npm run dist`:
 If you are running the source code:
 1. **Python**: `pip install -r requirements.txt`
 2. **Node**: `npm install`
-3. **Run**: `npm start` (Launches the Electron Shell + Python Sidecar)
+3. **Run**: `npm start` (v1.6.8: Automatically detects `venv` and launches Sidecar)
 
 ## 🏗️ How to Bundle (v1.3.0+)
 To create a new executable:

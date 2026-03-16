@@ -6,17 +6,9 @@ This page tracks the "Shelved" and "Upcoming" concepts for the OJT-Tracker. Thes
 
 ## 📂 Active Roadmap Items
 
-### 1. OS Notifications & Reminders 🔔 (Shelved from v1.5.0)
-- **Objective**: Native OS-level alerts for daily logging reminders and trajectory shifts.
-- **Spec**: Integration with Electron's `Notification` system.
-
-### 2. Multi-Student Profiles 👥 (Shelved from v1.5.0)
-- **Objective**: Support for multiple OJT records within a single app instance.
-- **Spec**: SQLite database swapping or `student_id` abstraction.
-
-### 3. Hybrid Cloud Sync (WebDAV/Firebase) ☁️ (Shelved from v1.5.0)
-- **Objective**: Synchronize logs across multiple devices.
-- **Spec**: Integration with self-hosted WebDAV providers or a Firebase backend.
+### 4. One-Click Packaging (.exe) via PyInstaller 📦
+- **Objective**: Bundle the entire application (Electron + Python Backend) into a single, portable executable.
+- **Spec**: Use PyInstaller to "freeze" the backend and Electron-Builder to wrap it all into a zero-dependency installer.
 
 ---
 
