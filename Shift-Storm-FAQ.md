@@ -70,4 +70,14 @@
 **👔 Support**: "CLICK THE TRASH CAN ICON! It’s the universal symbol for 'delete'! Why is this F^#%! hard for you?! Click 'delete' and **MOVE ON!**"
 
 ### **20. 💅 "Are you mad at me? You seem really intense today."**
-**👔 Support**: "**I AM ABSOLUTELY D&#$! EXASPERATED!** Log your hours, close the window, and don't speak to me until v1.4.0! **GO WORK!**"
+**👔 Support**: "**I AM ABSOLUTELY D&#$! EXASPERATED!** Log your hours, close the window, and don't speak to me until v1.5.0! **GO WORK!**"
+
+### **21. 💅 "The chart looks like a bunch of red squares now. Did the app get chickenpox?"**
+**👔 Support**: "IT’S A **HEATMAP**, YOU ABSOLUTE DOUGHNUT! It shows your 'Temporal Intensity'! Each square is a day, and the darker the red, the more hours you rendered! If you can't handle the intensity, click the **'Switch to Bar Chart'** button and go back to your simple life! **READ THE TOGGLE!**"
+
+### **22. 💅 "I can finally see the 'Export' options in the dark! Was it a ghost before?"**
+**👔 Support**: "No, it was a F&#$* CSS bug that I just CRUSHED! It’s called accessibility! Now you can export your data at 3 AM without squinting like a confused owl! **USE YOUR EYES!**"
+
+---
+
+_Now get back to work before I find a way to fire you from your own internship!_
