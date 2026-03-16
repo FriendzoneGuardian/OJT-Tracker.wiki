@@ -37,3 +37,10 @@ Elevate your data tracking with new visualization tools:
 - **Temporal Intensity (Heatmap)**: The default dashboard view showing work density over the last 8 weeks.
 - **Chart Toggle**: Use the **"Switch to..."** button near the chart to swap between the Heatmap and Bar Graph on the fly.
 - **AMOLED Excellence**: High-contrast readability fixes for all dropdowns and modals in dark modes.
+
+## 🕒 Clockwork Calibration (v1.6.0)
+The v1.6.0 "Clockwork" engine introduces smarter shift handling:
+- **Night Owl Duty**: Use the toggle in the Entry Modal for overnight shifts (e.g., 10 PM to 6 AM). It handles the midnight crossover automatically.
+- **Auto-Normalization**: Type `1:00` in Afternoon fields and it automatically becomes `13:00`. (Intelligently disabled for Night Owls!)
+- **Manual Speed**: Found in **Settings**, this lets you override the rolling average with a fixed daily target (e.g., 8h/day).
+- **Overtime Toggle**: Allow hours to exceed 8.0h daily by enabling this in Settings.
