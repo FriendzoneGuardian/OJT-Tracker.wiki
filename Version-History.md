@@ -2,12 +2,29 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.5.0] Heat of the Moment (Latest)
+## [v1.7.3] Holiday Integrity (Latest)
+**Release Date**: March 23, 2026
+- **Scraper Overhaul**: Hotfixed Selenium logic to support `D MMM` (e.g., "1 Jan") date formats for 100% coverage.
+- **Manual Add Fix**: Restored integrity of manual holiday addition logic.
+- **Year-End Sweep**: Automated prompt on Dec 31st to gracefully clean up past holidays.
+
+## [v1.7.0] Time Scavenger
+**Release Date**: March 23, 2026
+- **Auto-Sync Holidays**: Built-in Selenium scraper to fetch Philippine holidays directly from timeanddate.com.
+- **Sync Button**: Integrated "Sync Year" action directly into the Calendar Modal.
+
+## [v1.6.10] Legacy Preservation
+**Release Date**: March 22, 2026
+- **Historical Integrity**: Disabled auto-deletion of past holidays on startup to preserve audit logs and absence context.
+
+## [v1.6.0] Clockwork Calibration
+**Release Date**: March 20, 2026
+- **Night Owl Mode**: Crossover handling for shifts that span across midnight.
+- **Auto-Normalization**: Smart time input correction (e.g., `1:00` -> `13:00`).
+- **Manual Speed Strategy**: Fixed-rate projection override for customized trajectories.
+
+## [v1.5.0] Heat of the Moment
 **Release Date**: March 16, 2026
-- **Temporal Heatmap**: Github-style intensity map for bird's-eye progress tracking.
-- **Chart Toggle**: Runtime switch between Heatmap and Bar Graph views.
-- **AMOLED Readability**: Fixed white-on-white text in dropdowns and menus.
-- **Improved Trajectory**: Fine-tuned end-date calculations for overlapping exclusions.
 
 ## [v1.4.0] Temporal Archives
 **Release Date**: March 16, 2026

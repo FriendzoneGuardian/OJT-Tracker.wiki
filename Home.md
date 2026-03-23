@@ -5,7 +5,7 @@ The **OJT-Tracker** (by FriendzoneGuardian) is a premium, high-performance tool 
 ## 🌟 Key Features
 - **Smart Trajectory**: Not just a calculator, but a calendar-aware simulator that predicts your exact completion date.
 - **Weekend Flexibility**: Working on Saturdays? Toggle them in settings.
-- **Holiday Awareness**: Pre-loaded with 2026 Philippine holidays, fully customizable.
+- **Holiday Awareness**: Auto-syncing Philippine holidays via Selenium Scraper (Time Scavenger engine).
 - **"On Wheels" Mobility**: Portable data and standalone builds for IT-friendly deployment.
 
 ## 🗺️ Navigation
@@ -24,4 +24,4 @@ Already installed? Just run:
 
 ---
 ---
-*Version: 1.6.8 "Clockwork Calibration" | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
+*Version: 1.7.3 "Time Scavenger" | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*

@@ -20,9 +20,11 @@ Need to include Saturdays in your work week?
 
 ## 📅 Managing Holidays
 Use the **Calendar Icon** to manage non-working dates:
-- **Holidays**: Shared national dates (Auto-cleans when past).
+- **Sync Holidays**: Click the Sync button to automatically download the current year's Philippine holidays directly from the web! (v1.7.3 supports multiple date formats for 100% coverage).
+- **Holidays**: Shared national dates.
 - **Exclusions**: Personal skip-dates (Sick days, personal leaves).
 - **Pagination**: Use the search and page controls to manage large lists.
+- **Year-End Sweep**: On New Year's Eve (Dec 31), you'll gracefully be prompted to wipe past holidays clean and prep for the next year.
 
 ## 🚪 Closing & Re-opening
 To stop the app, simply **close the window** like any professional piece of software. 

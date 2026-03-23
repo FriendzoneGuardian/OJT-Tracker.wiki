@@ -20,7 +20,7 @@ cd OJT-Tracker
 # Backend
 python -m venv venv
 venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r requirements.txt  # Now includes selenium for holiday syncing
 
 # Frontend
 npm install
@@ -36,3 +36,5 @@ The logic resides in `app.py` under the `get_stats()` endpoint. It uses an itera
 - `/api/export/multi?format=[xlsx|csv|txt]`: Unified export engine.
 - `/api/snapshot`: (POST) Triggers a `shutil` copy of the DB.
 - `/api/import`: (POST) Handles multipart file uploads for merging logic.
+- `/api/holidays/sync`: (POST) Triggers `scraper.py` (Selenium) to fetch current year holidays.
+- `/api/cleanup_year`: (POST) Removes holidays and exclusions earlier than today.

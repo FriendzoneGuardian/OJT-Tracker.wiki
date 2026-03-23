@@ -10,6 +10,10 @@ This page tracks the "Shelved" and "Upcoming" concepts for the OJT-Tracker. Thes
 - **Objective**: Bundle the entire application (Electron + Python Backend) into a single, portable executable.
 - **Spec**: Use PyInstaller to "freeze" the backend and Electron-Builder to wrap it all into a zero-dependency installer.
 
+### 5. Import Holidays Functionality (v1.8.x) 📥
+- **Objective**: Allow users to import custom holiday lists via CSV, Excel, or JSON.
+- **Context**: Complements the current Selenium Auto-Sync for off-grid users.
+
 ---
 
 ## 🌟 New Proposal Pool (Regenerated)
