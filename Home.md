@@ -5,23 +5,30 @@ The **OJT-Tracker** (by FriendzoneGuardian) is a premium, high-performance tool 
 ## 🌟 Key Features
 - **Smart Trajectory**: Not just a calculator, but a calendar-aware simulator that predicts your exact completion date.
 - **Weekend Flexibility**: Working on Saturdays? Toggle them in settings.
-- **Holiday Awareness**: Auto-syncing Philippine holidays via Selenium Scraper (Time Scavenger engine).
+- **Holiday Awareness**: Pre-loaded with 2026 Philippine holidays, fully customizable.
 - **"On Wheels" Mobility**: Portable data and standalone builds for IT-friendly deployment.
+- **Chart.js Analytics** *(v1.8.0)*: 4 interactive chart views — Area, Progress Tracker, Monthly Breakdown, and Temporal Heatmap — rendered client-side with full hover tooltips.
+- **Thermal Printing** *(v1.8.0)*: Print an official OJT Proof Log on any Epson TM-82X or Generic/Text printer. Includes monthly breakers, H:MM formatting, and a fun RPG Level Summary.
+- **User Profile** *(v1.8.0)*: Add your intern name in Settings — it appears on your receipt header.
 
 ## 🗺️ Navigation
-- [📖 User Guide](User-Guide.md): Master the interface and tracking logic.
-- [🛞 Deployment Guide](Deployment-Guide.md): Technical steps for "Clockwork-Cold" setup.
-- [🛠️ Technical Reference](Technical-Reference.md): For the Vibecoders and AI Agents (Agent-Friendly!).
-- [📚 Version History](Version-History.md): Timeline of milestones and evolution.
-- [🚀 Future Roadmap](Future-Plans-&-Roadmap.md): Shelved and upcoming features.
-- [🌶️ Shift Storm FAQ](Shift-Storm-FAQ.md): **SPICY FAQ** (Selective Language Disclaimer).
+- [📖 User Guide](User-Guide): Master the interface and tracking logic.
+- [📊 Analytics & Charts](Analytics-Charts): Chart.js views — Area, Combo, Monthly, Heatmap.
+- [🖨️ Thermal Printing](Thermal-Printing): Receipt layout, configuration, and printer setup.
+- [🌩️ Shift Storm FAQ](Shift-Storm-FAQ): Night Owl / overtime edge cases and fixes.
+- [🛞 Deployment Guide](Deployment-Guide): Technical steps for "On Wheels" setup.
+- [🛠️ Technical Reference](Technical-Reference): For Vibecoders and AI Agents.
+- [📅 Future Plans & Roadmap](Future-Plans-&-Roadmap): Upcoming features.
+- [📋 Version History](Version-History): Changelog across all releases.
 
-Already installed? Just run:
-- **Command**: `npm start`
-- **Cold Start Protocol (v1.6.8+)**: The app automatically detects your `venv` and wakes up the sidecar. No manual activation required!
-- **Plan B (PowerShell)**: Use `.\venv\Scripts\Activate.ps1; npm start` if the automated boot hangs.
-- **Plan C (Standalone)**: Run `python app.py` from the `venv` to access via browser only.
+## ⚡ Quick Resume
+Already installed? Here is how to get back into the flow:
+```bash
+npm start
+```
+Or manually:
+- **Windows**: `venv\Scripts\activate && python app.py`
+- **Lazy Mode**: Double-click `run.bat`.
 
 ---
----
-*Version: 1.7.3 "Time Scavenger" | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
+*Version: 1.8.0 "Chart Surgeon" | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
