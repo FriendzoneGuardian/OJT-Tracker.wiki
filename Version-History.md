@@ -2,7 +2,23 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.7.3] Holiday Integrity (Latest)
+## [v1.8.0] Chart Surgeon ✨ **(Latest)**
+**Release Date**: April 27, 2026
+
+A major architectural pivot replacing the entire server-side charting stack with a client-side Chart.js implementation, plus full thermal printing support and several UI polish fixes.
+
+- **Chart.js Migration**: Replaced Seaborn, Matplotlib, and NumPy (~150MB) with a locally-bundled Chart.js v4.4.3 (~200KB). Charts now render entirely in-browser with full interactivity.
+- **4 Chart Views**: Area Chart (default), Progress Tracker (dual-axis combo), Monthly Breakdown (horizontal bar), Temporal Intensity Heatmap (custom Canvas2D).
+- **New `/api/chart-data` Endpoint**: Returns raw JSON for all chart types in a single call instead of Base64-encoded PNG images.
+- **Thermal Printing** (`print_time_summary.py`): Full OJT Proof Log for Epson TM-82X. Features monthly breakers with inline stats, H:MM time format, version in header, and RPG-style Level Summary (RANK/STATUS/EXP).
+- **User Profile**: `user_name` field added to Settings. Auto-migrated on first boot. Appears in the receipt header.
+- **UI Fixes**: Export dropdown dark-mode text contrast fixed, table headers bumped to `zinc-400`, all modals raised to `z-[100]`, fixed `@apply` CSS in `<style>` tag (caused settings name field to be un-selectable).
+- **Loading Screen**: Phase labels (warmup), glowing pulse bar at completion, 13 new flavor quotes, version subtitle.
+- **XlsxWriter**: Added as an explicit dependency for Excel export support.
+
+---
+
+## [v1.7.3] Holiday Integrity
 **Release Date**: March 23, 2026
 - **Scraper Overhaul**: Hotfixed Selenium logic to support `D MMM` (e.g., "1 Jan") date formats for 100% coverage.
 - **Manual Add Fix**: Restored integrity of manual holiday addition logic.
@@ -20,7 +36,7 @@ This page documents the evolution of the **OJT-Tracker**, from its humble SQL be
 ## [v1.6.0] Clockwork Calibration
 **Release Date**: March 20, 2026
 - **Night Owl Mode**: Crossover handling for shifts that span across midnight.
-- **Auto-Normalization**: Smart time input correction (e.g., `1:00` -> `13:00`).
+- **Auto-Normalization**: Smart time input correction (e.g., `1:00` → `13:00`).
 - **Manual Speed Strategy**: Fixed-rate projection override for customized trajectories.
 
 ## [v1.5.0] Heat of the Moment
