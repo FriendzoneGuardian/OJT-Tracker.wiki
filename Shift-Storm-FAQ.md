@@ -90,8 +90,14 @@
 ### **26. 💅 "The loading screen said I'm 'IDLE'. I'm not idle, I'm here!"**
 **👔 Support**: "It means you haven't logged any hours **today**, you absolute doorknob! The app checks if today's date is in the database! Log a single entry for today and your STATUS becomes **GRINDING**! It takes FIVE SECONDS! **LOG. YOUR. HOURS. NOW.**"
 
-### **27. 💅 "I can't activate my venv! The program starts but I just see the loading screen forever!"**
-**👔 Support**: "LISTEN VERY CAREFULLY because I am only typing this ONCE: `npm start` does not need you to manually activate anything! The Cold Start Protocol auto-detects your `venv` and handles everything! If you see the loading screen stuck, it means Flask NEVER STARTED. Open your terminal, check if a process is eating port 8080, or reinstall the damn dependencies with `pip install -r requirements.txt` inside the venv! **SEE THE TROUBLESHOOTING SECTION AND STOP STARING AT THE LOADING SCREEN!**"
+### **28. 💅 "The Transmutation thingy says I lost 33 hours! I'm literally going to cry. How is this possible?"**
+**👔 Support**: "IT'S CALLED **CONSEQUENCES**, you absolute sponge! You were late for the core window or you skipped out for lunch! Every time you miss a 15-minute block, you lose a full hour because that's what the **POLICY** says! I didn't steal your time; you GAVE it away! **DON'T BE LATE AND YOU WON'T LOSE HOURS!**"
+
+### **29. 💅 "I arrived at 7:35 and it still penalized me! Your app is a bully!"**
+**👔 Support**: "READ. THE. RULESET. If your company says 7:30 is the start and I haven't added a **Grace Period** yet, then 7:31 is LATE! I added a 15-minute grace window in v1.9.1 just for people like you who can't find their shoes in the morning! If you're still late after THAT, don't come crying to me! **SET AN ALARM AND SHOW UP ON TIME!**"
+
+### **30. 💅 "What's a 'Fixed Deduction'? Is the app eating my time like a snack?"**
+**👔 Support**: "YES! It's for your **FORCED SNACK BREAKS**, you absolute fruitcake! If your company says everyone loses 30 minutes a day for downtime, then the app takes it! It's better than your boss finding out you're 'forgetting' to log your breaks! **IT'S TRANSPARENCY, NOT THEFT!**"
 
 ---
 

@@ -46,3 +46,12 @@ The v1.6.0 "Clockwork" engine introduces smarter shift handling:
 - **Auto-Normalization**: Type `1:00` in Afternoon fields and it automatically becomes `13:00`. (Intelligently disabled for Night Owls!)
 - **Manual Speed**: Found in **Settings**, this lets you override the rolling average with a fixed daily target (e.g., 8h/day).
 - **Overtime Toggle**: Allow hours to exceed 8.0h daily by enabling this in Settings.
+ 
++## 🪄 Transmutation Engine (v1.9.1)
++The Transmuter is a policy-aware calculator for late/undertime penalties:
++- **Importing**: Click "Transmute Lates" in the sidebar and upload a Ruleset (`.md` or `.json`).
++- **Grace Period**: Many rulesets include a "Flexi" window (e.g., 15 mins) where you aren't penalized for minor delays.
++- **Fixed Deductions**: Mandatory deductions for snack breaks or daily downtime are applied automatically to every working day.
++- **Recalculation**: Every time you import or update a ruleset, the app performs a full historical audit to show your current **Credited Hours**.
++- **Thermal Proof**: Your daily deductions are tracked in the `-D` column of the printed log receipt.
++
