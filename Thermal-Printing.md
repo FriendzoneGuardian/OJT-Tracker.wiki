@@ -49,26 +49,28 @@ Avg/Day    : 7.8 hrs (7:48)
 ```
 
 #### 4. Official OJT Log
-Full chronological entry history, grouped by month with inline monthly stats:
+Full chronological entry history, grouped by month with inline monthly stats. If a **Transmutation Ruleset** is active, a `-D` column displays daily deductions:
 
 ```
        OFFICIAL OJT LOG
-DATE           IN       OUT      H:MM
+DATE          IN    OUT    H:MM   -D
 ------[MAR (3)] -- [64.5h/13d]------
-03-01-26      08:00    17:00     8:00
-03-02-26      08:00    16:30     7:30
+03-01-26      08:00 17:00   8:00  0.5h
+03-02-26      08:00 16:30   7:30
 ...
-------[APR (4)] -- [48.0h/7d]-------
-04-01-26      08:00    17:00     8:00
 ```
 
-#### 5. Level Summary
+#### 5. Transmutation Summary
+Replaces the "Level Summary" when a ruleset is active:
+
 ```
 ------------------------------------------
-        >>> LEVEL SUMMARY <<<
-  RANK   : JUNIOR
-  STATUS : GRINDING
-  EXP    : 54.3% COMPLETE
+      >>> TRANSMUTATION LOG <<<
+  Penalty Rate: 60m / 15m block
+  Fixed/Day   : 30m (Break/Down)
+  TOTAL TRANSMUTATION: -35.5 hrs
+  CREDITED    : 400.3 hrs
+  ACTUAL EXP  : 82.4% COMPLETE
 ------------------------------------------
 ```
 

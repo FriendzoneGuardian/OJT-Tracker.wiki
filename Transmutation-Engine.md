@@ -14,25 +14,27 @@ Rulesets are stored in the `Company Rulesets/` directory and are segregated into
 ### **Technical JSON Block**
 Each ruleset contains a hidden JSON block that the tracker parses. Below is the standard schema:
 
-```json
 {
-  "grace_period_minutes": 0,
+  "grace_period_minutes": 15,
   "morning_start": "08:00",
   "morning_end": "12:00",
   "afternoon_start": "13:00",
   "afternoon_end": "17:00",
-  "penalty_per_15_mins_minutes": 30
+  "penalty_per_15_mins_minutes": 30,
+  "fixed_daily_deduction_minutes": 15
 }
 ```
 
+- `grace_period_minutes`: Forgiveness window (e.g., 15 mins). Lateness within this window triggers 0 penalty.
+- `fixed_daily_deduction_minutes`: Mandatory deductions per day for snack breaks, downtime, or maintenance.
 - `morning_start / morning_end`: The official boundaries for the AM shift.
 - `afternoon_start / afternoon_end`: The official boundaries for the PM shift.
 - `penalty_per_15_mins_minutes`: The amount of "OJT Credit" deducted for every 15-minute block of discrepancy.
 
 ## ⚖️ The "15-Minute" Rule
 By default, the engine uses **ceiling-based increments**. 
-- If you are **1 minute** late, you incur **1 unit** of penalty.
-- If you are **16 minutes** late, you incur **2 units** of penalty.
+- If you are **1 minute** late (and grace period is 0), you incur **1 unit** of penalty.
+- If you are **16 minutes** late (and grace period is 15), you incur **2 units** of penalty (as the penalty calculates from the official start time once the grace is exceeded).
 - The unit size is defined by `penalty_per_15_mins_minutes`.
 
 ## 🏛️ Government 4-Day Mandate
