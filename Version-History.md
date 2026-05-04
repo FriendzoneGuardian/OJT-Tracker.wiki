@@ -2,7 +2,20 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.8.0] Chart Surgeon ✨ **(Latest)**
+## [v1.9.0] Transmutation Engine ✨ **(Latest)**
+**Release Date**: May 4, 2026
+
+The "Late and Undertime Transmutation" update. This version introduces a robust policy-aware engine for automatically calculating time deductions based on company rulesets.
+
+- **Transmutation Engine**: New sidebar wizard for calculating penalty deductions. Supports tiered late/undertime rules, tiered 15-minute increments, and multi-shift (Morning/Afternoon) validation.
+- **Company Rulesets**: Support for importing Markdown files with embedded JSON configuration blocks. Includes pre-loaded rulesets for major Bukidnon-based entities (M. Montesclaros Group, OBX, DENR, DepEd).
+- **Government "4-Day" Compliance**: Added specific rulesets for the 2026 Energy Conservation mandate (7:00 AM – 6:00 PM compressed shifts).
+- **Ruleset Segregation**: Organized company rulesets into `Government` and `Private` directories for easier management.
+- **UI Polish**: Sidebar integration for the Transmute tool, improved modal contrast in light mode, and version bumping across all system labels.
+
+---
+
+## [v1.8.0] Chart Surgeon
 **Release Date**: April 27, 2026
 
 A major architectural pivot replacing the entire server-side charting stack with a client-side Chart.js implementation, plus full thermal printing support and several UI polish fixes.

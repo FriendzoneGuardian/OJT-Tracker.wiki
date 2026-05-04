@@ -7,9 +7,10 @@ The **OJT-Tracker** (by FriendzoneGuardian) is a premium, high-performance tool 
 - **Weekend Flexibility**: Working on Saturdays? Toggle them in settings.
 - **Holiday Awareness**: Pre-loaded with 2026 Philippine holidays, fully customizable.
 - **"On Wheels" Mobility**: Portable data and standalone builds for IT-friendly deployment.
-- **Chart.js Analytics** *(v1.8.0)*: 4 interactive chart views — Area, Progress Tracker, Monthly Breakdown, and Temporal Heatmap — rendered client-side with full hover tooltips.
-- **Thermal Printing** *(v1.8.0)*: Print an official OJT Proof Log on any Epson TM-82X or Generic/Text printer. Includes monthly breakers, H:MM formatting, and a fun RPG Level Summary.
-- **User Profile** *(v1.8.0)*: Add your intern name in Settings — it appears on your receipt header.
+- **Chart.js Analytics** *(v1.8.0)*: 4 interactive chart views — Area, Progress Tracker, Monthly Breakdown, and Temporal Heatmap.
+- **Thermal Printing** *(v1.8.0)*: Print an official OJT Proof Log on any Epson TM-82X or Generic/Text printer.
+- **Transmutation Engine** *(v1.9.0)* ✨: A policy-aware penalty calculator that automatically deducts hours for late arrivals and undertime based on custom company rulesets.
+- **User Profile**: Add your intern name in Settings — it appears on your receipt header.
 
 ## 🗺️ Navigation
 - [📖 User Guide](User-Guide): Master the interface and tracking logic.
@@ -19,6 +20,7 @@ The **OJT-Tracker** (by FriendzoneGuardian) is a premium, high-performance tool 
 - [🛞 Deployment Guide](Deployment-Guide): Technical steps for "On Wheels" setup.
 - [🛠️ Technical Reference](Technical-Reference): For Vibecoders and AI Agents.
 - [📅 Future Plans & Roadmap](Future-Plans-&-Roadmap): Upcoming features.
+- [🪄 Transmutation Engine](Transmutation-Engine): Company rulesets, late/undertime penalties, and JSON config.
 - [📋 Version History](Version-History): Changelog across all releases.
 
 ## ⚡ Quick Resume
@@ -31,4 +33,4 @@ Or manually:
 - **Lazy Mode**: Double-click `run.bat`.
 
 ---
-*Version: 1.8.0 "Chart Surgeon" | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
+*Version: 1.9.0 "Transmutation Engine" | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*

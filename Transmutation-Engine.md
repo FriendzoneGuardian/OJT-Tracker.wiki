@@ -1,0 +1,42 @@
+# 🪄 Transmutation Engine
+
+The **Transmutation Engine** (introduced in v1.9.0) is a specialized module designed to handle the complex "deduction" logic used by various companies to penalize lateness and undertime.
+
+## 🚀 How it Works
+Unlike standard OJT tracking where you simply log hours, many companies (especially in construction and government) apply specific penalties if you arrive late or leave early. The Transmutation Engine automates this calculation by:
+1.  **Parsing a Ruleset**: You import a company-specific Markdown file.
+2.  **Validating Shifts**: It checks your logs against official shift start/end times (including lunch breaks).
+3.  **Applying Penalties**: It calculates deductions based on tiered time increments (e.g., every 15 minutes of lateness = 1 hour deduction).
+
+## 📂 Company Rulesets
+Rulesets are stored in the `Company Rulesets/` directory and are segregated into `Government` and `Private` folders.
+
+### **Technical JSON Block**
+Each ruleset contains a hidden JSON block that the tracker parses. Below is the standard schema:
+
+```json
+{
+  "grace_period_minutes": 0,
+  "morning_start": "08:00",
+  "morning_end": "12:00",
+  "afternoon_start": "13:00",
+  "afternoon_end": "17:00",
+  "penalty_per_15_mins_minutes": 30
+}
+```
+
+- `morning_start / morning_end`: The official boundaries for the AM shift.
+- `afternoon_start / afternoon_end`: The official boundaries for the PM shift.
+- `penalty_per_15_mins_minutes`: The amount of "OJT Credit" deducted for every 15-minute block of discrepancy.
+
+## ⚖️ The "15-Minute" Rule
+By default, the engine uses **ceiling-based increments**. 
+- If you are **1 minute** late, you incur **1 unit** of penalty.
+- If you are **16 minutes** late, you incur **2 units** of penalty.
+- The unit size is defined by `penalty_per_15_mins_minutes`.
+
+## 🏛️ Government 4-Day Mandate
+In compliance with **Memorandum Circular No. 114 (2026)**, specific 4-day compressed rulesets are included. These shift the official hours to **7:00 AM – 6:00 PM** to reflect energy conservation measures implemented in the executive branch.
+
+---
+*For questions regarding specific company policies, consult your HR or Site Supervisor.*
