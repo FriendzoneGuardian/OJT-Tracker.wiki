@@ -2,7 +2,23 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.9.0] Transmutation Engine ✨ **(Latest)**
+## [v1.9.1] Transmutation Engine Refined ✨ **(Latest)**
+**Release Date**: May 4, 2026
+
+The "Policy Hardening" update. This version refines the Transmutation logic to support real-world HR policies like grace periods, flexi-time, and mandatory snack/downtime deductions.
+
+- **Grace Period Support**: Added `grace_period_minutes` to the engine. Penalties are only triggered if the discrepancy exceeds the grace window (e.g., 15 minutes).
+- **Fixed Daily Deductions**: Added `fixed_daily_deduction_minutes` for mandatory non-working time like **Snack Breaks** or **Maintenance Downtime** applied to every logged day.
+- **Thermal Receipt Audit**:
+    *   Added a **`-D` (Deduction)** column to the Official OJT Log history table on receipts.
+    *   Renamed summary labels to **`TOTAL TRANSMUTATION`** for better policy alignment.
+    *   Displays **Fixed/Day** line items for transparency.
+- **Window Scaling**: Increased the base application window size to **1400x900** to accommodate detailed transmutation summaries and interactive charts.
+- **Dependency Update**: Added `python-escpos`, `pywin32`, and `setuptools` (v69) to the project requirements to ensure thermal printing stability on Python 3.14.
+
+---
+
+## [v1.9.0] Transmutation Engine
 **Release Date**: May 4, 2026
 
 The "Late and Undertime Transmutation" update. This version introduces a robust policy-aware engine for automatically calculating time deductions based on company rulesets.
