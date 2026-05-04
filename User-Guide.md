@@ -54,4 +54,7 @@ The v1.6.0 "Clockwork" engine introduces smarter shift handling:
 +- **Fixed Deductions**: Mandatory deductions for snack breaks or daily downtime are applied automatically to every working day.
 +- **Recalculation**: Every time you import or update a ruleset, the app performs a full historical audit to show your current **Credited Hours**.
 +- **Thermal Proof**: Your daily deductions are tracked in the `-D` column of the printed log receipt.
+
+> [!TIP]
+> Need to add a new company? Check out the [📖 Creating Rulesets](Creating-Company-Rulesets) guide for a step-by-step walkthrough using our maid-approved template!
 +

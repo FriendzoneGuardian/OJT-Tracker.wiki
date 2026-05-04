@@ -21,6 +21,7 @@ The **OJT-Tracker** (by FriendzoneGuardian) is a premium, high-performance tool 
 - [🛠️ Technical Reference](Technical-Reference): For Vibecoders and AI Agents.
 - [📅 Future Plans & Roadmap](Future-Plans-&-Roadmap): Upcoming features.
 - [🪄 Transmutation Engine](Transmutation-Engine): Company rulesets, late/undertime penalties, and JSON config.
+- [📝 Creating Rulesets](Creating-Company-Rulesets): How to use the OJT Maid's template for your company.
 - [📋 Version History](Version-History): Changelog across all releases.
 
 ## ⚡ Quick Resume
