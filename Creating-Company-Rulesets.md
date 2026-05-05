@@ -28,7 +28,9 @@ This is the most important part, Master! At the bottom of the file, you'll see a
   "afternoon_start": "13:00",
   "afternoon_end": "17:00",
   "penalty_per_15_mins_minutes": 60,
-  "fixed_daily_deduction_minutes": 0
+  "fixed_daily_deduction_minutes": 0,
+  "include_saturday": true,
+  "include_sunday": false
 }
 ```
 
@@ -37,6 +39,7 @@ This is the most important part, Master! At the bottom of the file, you'll see a
 *   **`morning_start / afternoon_end`**: Your official clock-in and clock-out boundaries.
 *   **`penalty_per_15_mins_minutes`**: How many minutes of credit do you lose for every 15-minute block of lateness? (e.g., `60` for a 1-hour penalty).
 *   **`fixed_daily_deduction_minutes`**: Any mandatory downtime, like a 30-minute snack break that happens every day? Put it here! (e.g., `30`).
+*   **`include_saturday / include_sunday`**: Does this company work weekends? Set these to `true` to auto-configure the tracker's calendar when you import the ruleset!
 
 ## 🪄 Step 4: Transmute!
 Once your file is saved:
