@@ -2,7 +2,18 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.9.1] Transmutation Engine Refined ✨ **(Latest)**
+## [v1.9.4] Voluntary Breaks & Weekend Auto-Config ✨ **(Latest)**
+**Release Date**: May 5, 2026
+
+This update fine-tunes the Transmutation Engine to better reflect "winding up/down" work periods and voluntary break policies.
+
+- **Voluntary Break Support**: Clarified that `fixed_daily_deduction_minutes` is for mandatory downtime only. All default rulesets (including M. Montesclaros) now set this to **0 minutes** by default to prevent accidental "snack taxes."
+- **Weekend Auto-Toggle**: Rulesets can now include `"include_saturday": true` or `"include_sunday": true`. When imported, the OJT-Tracker will automatically enable these workdays in the global settings, adjusting your trajectory instantly.
+- **Ruleset Revision**: Updated the **M. Montesclaros Group** ruleset to use the 8:00 AM – 4:00 PM core window with Saturday work enabled by default.
+
+---
+
+## [v1.9.1] Transmutation Engine Refined
 **Release Date**: May 4, 2026
 
 The "Policy Hardening" update. This version refines the Transmutation logic to support real-world HR policies like grace periods, flexi-time, and mandatory snack/downtime deductions.
