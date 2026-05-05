@@ -13,6 +13,7 @@ Rulesets are stored in the `Company Rulesets/` directory and are segregated into
 
 ### **Technical JSON Block**
 Each ruleset contains a hidden JSON block that the tracker parses. Below is the standard schema:
+
 ```json
 {
   "grace_period_minutes": 15,
@@ -21,14 +22,14 @@ Each ruleset contains a hidden JSON block that the tracker parses. Below is the 
   "afternoon_start": "13:00",
   "afternoon_end": "17:00",
   "penalty_per_15_mins_minutes": 30,
-  "fixed_daily_deduction_minutes": 15,
+  "fixed_daily_deduction_minutes": 0,
   "include_saturday": true,
   "include_sunday": false
 }
 ```
 
 - `grace_period_minutes`: Forgiveness window (e.g., 15 mins). Lateness within this window triggers 0 penalty.
-- `fixed_daily_deduction_minutes`: Mandatory deductions per day for snack breaks, downtime, or maintenance.
+- `fixed_daily_deduction_minutes`: Mandatory deductions per day for snack breaks, downtime, or maintenance. **Set to 0 if breaks are voluntary.**
 - `include_saturday / include_sunday`: If set to `true`, the app will automatically enable these days in the global settings when the ruleset is imported.
 - `morning_start / morning_end`: The official boundaries for the AM shift.
 - `afternoon_start / afternoon_end`: The official boundaries for the PM shift.
