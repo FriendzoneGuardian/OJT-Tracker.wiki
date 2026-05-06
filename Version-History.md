@@ -2,14 +2,62 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.9.4] Voluntary Breaks & Weekend Auto-Config ✨ **(Latest)**
+## [v1.10.1] Forest Hardening — Hotfix 🔧 **(Latest)**
+**Release Date**: May 6, 2026
+
+Emergency stability patch resolving two backend crashes introduced during the palette migration.
+
+- **Emoji Encoding Fix**: Removed `🚀` rocket emoji from `app.py` `print()` statement that caused a `UnicodeEncodeError` on Windows `cp1252` terminals, crashing the Flask backend before it could bind to port 8080.
+- **`npm run start` Bootloader Fix**: Corrected a logic bug in `main.js` where `!isDev` caused an empty argument list to be passed to Python in production mode, silently opening an interactive Python REPL instead of `app.py`.
+- **Strict Compiled Mode Check**: The `scriptPath` selector now strictly checks `pythonPath.endsWith('app.exe')` to differentiate between the venv Python executable and a PyInstaller-compiled binary.
+
+---
+
+## [v1.10.0] Dev Mode & Bootloader Hardening 🛠️
+**Release Date**: May 6, 2026
+
+Introduced a developer-friendly workflow and stabilized the Electron bootloader.
+
+- **Dev Mode (`npm run dev`)**: Added `--dev` flag support. In dev mode, the window expands to 1800px, `DevTools` opens automatically, and the menu bar is visible.
+- **Hot Reloading**: Integrated `electron-reloader` for automatic UI refresh on file save during development.
+- **Flask Debug Bridge**: The `--dev` flag passed from Electron now propagates a `--debug` flag to the Flask subprocess, enabling Werkzeug's interactive debugger.
+- **Production Hardening**: Menu bar hidden, DevTools suppressed, and logging set to `ERROR` level in non-dev builds.
+- **App Name**: Project renamed to `better-late-than-never-rendering` in `package.json`. A masterpiece.
+
+---
+
+## [v1.9.4c] CMU Forest Green Palette 🌿
+**Release Date**: May 6, 2026
+
+Color identity overhaul to match the **Central Mindanao University (CMU)** official branding.
+
+- **Forest Green Palette**: Replaced the `scarlet` red color scheme with a `forest` green scale (`#16a34a` primary) across `tailwind.config.js`, `index.html`, `loading.html`, and `static/css/main.css`.
+- **CMU Tri-Color**: Forest Green (primary) + Gold/Amber (accent warnings, update toast) + Light Green (highlights) — matching CMU institutional colors.
+- **Chart.js Colors**: Updated hardcoded `#dc2626` hex values and `rgba(220,38,38)` fills to `#16a34a` and `rgba(22,163,74)` for chart lines and heatmaps.
+- **Glow Effects**: Progress bar and loading screen glows updated from red to green RGB values.
+- **Tailwind Rebuild**: Recompiled `static/css/main.css` to include all new `forest-*` utility classes.
+
+---
+
+## [v1.9.4b] UI Hierarchy Hardening & Toast System 🏗️
+**Release Date**: May 6, 2026
+
+Critical UI fix for the broken update notification and modal layering issues.
+
+- **Update Notification → Toast**: Migrated the `#update-banner` from a broken `absolute`-positioned element to a `fixed bottom-6 right-6` toast with `z-index: 99999`. It now slides in from the bottom right and is always fully interactive.
+- **Modal Z-Index Audit**: Applied explicit `z-[10000]` to all 5 modal overlays (`Settings`, `Import`, `Calendar`, `Entry`, `Transmute`) and `z-[10001]` to their inner content boxes. Eliminates all stacking conflicts with dropdowns (`z-[100]`) and sidebar (`z-10`).
+- **Strict Element Hierarchy**: `Page Content < Sidebar < Dropdowns < Modals < Update Toast`.
+
+---
+
+## [v1.9.4] Voluntary Breaks & Weekend Auto-Config ✨
 **Release Date**: May 5, 2026
 
 This update fine-tunes the Transmutation Engine to better reflect "winding up/down" work periods and voluntary break policies.
 
 - **Voluntary Break Support**: Clarified that `fixed_daily_deduction_minutes` is for mandatory downtime only. All default rulesets (including M. Montesclaros) now set this to **0 minutes** by default to prevent accidental "snack taxes."
 - **Weekend Auto-Toggle**: Rulesets can now include `"include_saturday": true` or `"include_sunday": true`. When imported, the OJT-Tracker will automatically enable these workdays in the global settings, adjusting your trajectory instantly.
-- **Ruleset Revision**: Updated the **M. Montesclaros Group** ruleset to use the 8:00 AM – 4:00 PM core window with Saturday work enabled by default.
+- **Ruleset Revision**: Updated the **M. Montesclaros Group** ruleset to `07:30 AM – 12:00 PM / 01:00 PM – 04:30 PM` to match the actual company policy, correcting a prior mismatch with the JSON config.
 
 ---
 

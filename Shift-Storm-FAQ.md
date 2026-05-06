@@ -99,6 +99,21 @@
 ### **30. 💅 "What's a 'Fixed Deduction'? Is the app eating my time like a snack?"**
 **👔 Support**: "YES! It's for your **FORCED SNACK BREAKS**, you absolute fruitcake! If your company says everyone loses 30 minutes a day for downtime, then the app takes it! It's better than your boss finding out you're 'forgetting' to log your breaks! **IT'S TRANSPARENCY, NOT THEFT!**"
 
+### **31. 💅 "The app is green now? I thought it was red. Did it get sick?"**
+**👔 Support**: "It didn't get sick, it got a PROMOTION! We switched to the **Central Mindanao University** color palette \u2014 Forest Green, Gold, and Light Green! It's an INSTITUTIONAL IDENTITY, not a mood! If you don't know what CMU stands for, maybe reconsider whether you should be using a university-adjacent tool! **READ THE BRANDING AND MOVE ON!**"
+
+### **32. 💅 "The update notification used to show up at the top and I couldn't click it. Was it decorative?"**
+**👔 Support**: "YES! It was basically ART! A BEAUTIFUL, UNCLICKABLE, Z-INDEX-CURSED banner sitting BEHIND the table like a ghost with no ambitions! I FIXED it! It's now a **TOAST** in the bottom-right corner, floating at `z-index: 99999`, ABOVE everything, CLICKABLE by default! **IT WAS EMBARRASSING AND IT'S BEEN CORRECTED!**"
+
+### **33. 💅 "My app said 'Connection Refused' and just... sat there. Did it give up on life?"**
+**👔 Support**: "THE APP GAVE UP BECAUSE **YOU** BROKE IT! There was a rocket emoji `\ud83d\ude80` in the Python backend code that Windows couldn't encode! One emoji. ONE! And the entire Flask server crashed before binding to port 8080! I removed the emoji, you can breathe again! **WINDOWS IS NOT UNICODE-FIRST AND THAT'S A DOCUMENTED FACT!**"
+
+### **34. 💅 "I ran 'npm start' and it opened a weird Python console thing instead of the tracker."**
+**👔 Support**: "THAT was a bootloader bug where `!isDev` accidentally passed an empty argument to Python, launching an interactive REPL instead of `app.py`! It was like giving someone a delivery address and forgetting to include the package! FIXED in v1.10.1! **RUN `npm start` AGAIN AND IT WILL WORK!**"
+
+### **35. 💅 "What's 'Dev Mode'? Are you developing more ways to confuse me?"**
+**👔 Support**: "Dev Mode is `npm run dev`! It gives ME \u2014 the developer \u2014 hot-reloading, DevTools, a wider window, and Flask's live debugger! It's so I can fix YOUR problems FASTER! You don't need to touch it! In fact, **DON'T TOUCH IT!** Just run `npm start` like a normal person and leave Dev Mode to the professionals!"
+
 ---
 
 _Now get back to work before I find a way to fire you from your own internship._
