@@ -22,6 +22,7 @@ Each ruleset contains a hidden JSON block that the tracker parses. Below is the 
   "afternoon_start": "13:00",
   "afternoon_end": "17:00",
   "penalty_per_15_mins_minutes": 30,
+  "fixed_late_penalty_minutes": 60,
   "fixed_daily_deduction_minutes": 0,
   "include_saturday": true,
   "include_sunday": false
@@ -33,13 +34,21 @@ Each ruleset contains a hidden JSON block that the tracker parses. Below is the 
 - `include_saturday / include_sunday`: If set to `true`, the app will automatically enable these days in the global settings when the ruleset is imported.
 - `morning_start / morning_end`: The official boundaries for the AM shift.
 - `afternoon_start / afternoon_end`: The official boundaries for the PM shift.
-- `penalty_per_15_mins_minutes`: The amount of "OJT Credit" deducted for every 15-minute block of discrepancy.
+- `penalty_per_15_mins_minutes`: The amount of "OJT Credit" deducted for every 15-minute block of discrepancy (tiered compounding penalty).
+- `fixed_late_penalty_minutes`: A flat, one-time penalty (e.g., 60 mins) applied for any instance of lateness past the grace period, regardless of the actual duration.
 
-## ⚖️ The "15-Minute" Rule
+## ⚖️ The "15-Minute" Rule vs Flat Penalties
+The engine supports two primary lateness penalty strategies, which can be used individually or simultaneously:
+
+**1. Tiered Compounding (`penalty_per_15_mins_minutes`)**
 By default, the engine uses **ceiling-based increments**. 
 - If you are **1 minute** late (and grace period is 0), you incur **1 unit** of penalty.
-- If you are **16 minutes** late (and grace period is 15), you incur **2 units** of penalty (as the penalty calculates from the official start time once the grace is exceeded).
+- If you are **16 minutes** late (and grace period is 15), you incur **2 units** of penalty.
 - The unit size is defined by `penalty_per_15_mins_minutes`.
+
+**2. Flat Instance Penalty (`fixed_late_penalty_minutes`)**
+Some companies employ a strict "Late is Late" rule, overriding increments entirely.
+- Any clock-in past the official start time + grace period triggers an automatic flat deduction (e.g., 1 hour), regardless of whether you were 5 minutes or 50 minutes late.
 
 ## 🏛️ Government 4-Day Mandate
 In compliance with **Memorandum Circular No. 114 (2026)**, specific 4-day compressed rulesets are included. These shift the official hours to **7:00 AM – 6:00 PM** to reflect energy conservation measures implemented in the executive branch.
