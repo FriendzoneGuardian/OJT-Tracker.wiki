@@ -2,8 +2,17 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.10.1] Forest Hardening — Hotfix 🔧 **(Latest)**
-**Release Date**: May 6, 2026
+## [v1.9.5] Daily Hours Cap Fix 🎯 **(Latest)**
+**Release Date**: May 22, 2026
+
+Critical fix to resolve the discrepancy between the app's logged hours and HR's calculations by strictly capping standard shifts.
+
+- **8.0h Ceiling Hardening**: Corrected standard shift cap logic in `app.py` to strictly enforce an 8.0-hour cap when `allow_overtime` is disabled (previously capped at 12.0h).
+- **Historical Recalculation**: Provided and ran `recalculate.py` to retroactively update all historical entries in `ojt_tracker.db` under the new 8.0h ceiling rules, successfully aligning total logged hours to match HR's figures.
+
+---
+
+## [v1.10.1] Forest Hardening — Hotfix 🔧
 
 Emergency stability patch resolving two backend crashes introduced during the palette migration.
 
