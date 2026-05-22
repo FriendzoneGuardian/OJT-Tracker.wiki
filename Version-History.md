@@ -2,7 +2,7 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.9.5] Daily Hours Cap Fix 🎯 **(Latest)**
+## [v1.10.2] Daily Hours Cap Fix 🎯 **(Latest)**
 **Release Date**: May 22, 2026
 
 Critical fix to resolve the discrepancy between the app's logged hours and HR's calculations by strictly capping standard shifts.
