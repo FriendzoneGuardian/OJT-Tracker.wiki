@@ -52,9 +52,15 @@ The v1.6.0 "Clockwork" engine introduces smarter shift handling:
 +- **Importing**: Click "Transmute Lates" in the sidebar and upload a Ruleset (`.md` or `.json`).
 +- **Grace Period**: Many rulesets include a "Flexi" window (e.g., 15 mins) where you aren't penalized for minor delays.
 +- **Fixed Deductions**: Mandatory deductions for snack breaks or daily downtime are applied automatically to every working day.
-+- **Recalculation**: Every time you import or update a ruleset, the app performs a full historical audit to show your current **Credited Hours**.
++- **Recalculation**: Every time you import or update a ruleset, the app performs a full historical audit. The dashboard will display a **Penalty Card** with remaining time, and the modal shows your total **Net Hours**!
 +- **Thermal Proof**: Your daily deductions are tracked in the `-D` column of the printed log receipt.
 
 > [!TIP]
 > Need to add a new company? Check out the [📖 Creating Rulesets](Creating-Company-Rulesets) guide for a step-by-step walkthrough using our maid-approved template!
+
+## 🎓 OJT Completion & Extra Hours (v1.11.0)
+When you finally hit your target hours, the app celebrates with you:
+- **Completion Swirl**: The donut chart receives a dynamically rotating, transparent green flair.
+- **Extra Hours Tracking**: If you continue logging hours past your target, an "Extra Hours" field dynamically appears below your Expected End date to track the surplus.
+- **Responsive Navigation**: The sidebar buttons scale dynamically to ensure everything remains accessible, even when new Penalty or Extra Hour cards appear.
 +

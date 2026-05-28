@@ -28,7 +28,7 @@
 **👔 Support**: "IT'S A **WINDOWS DESKTOP APP**! You're trying to run a marathon in six-inch heels on a treadmill! Read the F^#%! requirements before you waste another microsecond of my finite life! **RE-READ EVERYTHING AND COME BACK!**"
 
 ### **6. 💅 "The 'Expected End' date says I'm graduating in May. But I want to graduate in April! Fix it!"**
-**👔 Support**: "THE MATH. DOES NOT. CARE. ABOUT YOUR FEELINGS! You haven't rendered enough hours! I can't F^#%! invent time for you! If you want April, **WORK HARDER!** It's arithmetic, not a S#%*! negotiation!!"
+**👔 Support**: "THE MATH. DOES NOT. CARE. ABOUT YOUR FEELINGS! You haven't rendered enough hours! I can't F^#%! invent time for you! If you want April, **WORK HARDER!** It's arithmetic, not a S#%*! negotiation!! And if you work past your end date, it'll start logging **Extra Hours** below it, which won't get you a refund on your tuition!"
 
 ### **7. 💅 "Why can I only see 7 holidays at a time? It's so restrictive!"**
 **👔 Support**: "Because it's called 'clean design', you absolute clod! Seven items per page keeps the UI from looking like a D&#$! junk drawer explosion! Use the SEARCH BAR or the PAGINATION! **IT. IS. RIGHT. THERE.**"
@@ -91,7 +91,7 @@
 **👔 Support**: "It means you haven't logged any hours **today**, you absolute doorknob! The app checks if today's date is in the database! Log a single entry for today and your STATUS becomes **GRINDING**! It takes FIVE SECONDS! **LOG. YOUR. HOURS. NOW.**"
 
 ### **28. 💅 "The Transmutation thingy says I lost 33 hours! I'm literally going to cry. How is this possible?"**
-**👔 Support**: "IT'S CALLED **CONSEQUENCES**, you absolute sponge! You were late for the core window or you skipped out for lunch! Every time you miss a 15-minute block, you lose a full hour because that's what the **POLICY** says! I didn't steal your time; you GAVE it away! **DON'T BE LATE AND YOU WON'T LOSE HOURS!**"
+**👔 Support**: "IT'S CALLED **CONSEQUENCES**, you absolute sponge! You were late for the core window or you skipped out for lunch! Every time you miss a 15-minute block, you lose a full hour because that's what the **POLICY** says! The modal even shows your **Total Net Hours** at the bottom now so you can see exactly how much you have left after your terrible choices! I didn't steal your time; you GAVE it away! **DON'T BE LATE AND YOU WON'T LOSE HOURS!**"
 
 ### **29. 💅 "I arrived at 7:35 and it still penalized me! Your app is a bully!"**
 **👔 Support**: "READ. THE. RULESET. If your company says 7:30 is the start and I haven't added a **Grace Period** yet, then 7:31 is LATE! I added a 15-minute grace window in v1.9.1 just for people like you who can't find their shoes in the morning! If you're still late after THAT, don't come crying to me! **SET AN ALARM AND SHOW UP ON TIME!**"
@@ -107,12 +107,22 @@
 
 ### **33. 💅 "My app said 'Connection Refused' and just... sat there. Did it give up on life?"**
 **👔 Support**: "THE APP GAVE UP BECAUSE **YOU** BROKE IT! There was a rocket emoji `\ud83d\ude80` in the Python backend code that Windows couldn't encode! One emoji. ONE! And the entire Flask server crashed before binding to port 8080! I removed the emoji, you can breathe again! **WINDOWS IS NOT UNICODE-FIRST AND THAT'S A DOCUMENTED FACT!**"
+**👔 Support**: "THE APP GAVE UP BECAUSE **YOU** BROKE IT! There was a rocket emoji 🚀 in the Python backend code that Windows couldn't encode! One emoji. ONE! And the entire Flask server crashed before binding to port 8080! I removed the emoji, you can breathe again! **WINDOWS IS NOT UNICODE-FIRST AND THAT'S A DOCUMENTED FACT!**"
 
 ### **34. 💅 "I ran 'npm start' and it opened a weird Python console thing instead of the tracker."**
 **👔 Support**: "THAT was a bootloader bug where `!isDev` accidentally passed an empty argument to Python, launching an interactive REPL instead of `app.py`! It was like giving someone a delivery address and forgetting to include the package! FIXED in v1.10.1! **RUN `npm start` AGAIN AND IT WILL WORK!**"
 
 ### **35. 💅 "What's 'Dev Mode'? Are you developing more ways to confuse me?"**
-**👔 Support**: "Dev Mode is `npm run dev`! It gives ME \u2014 the developer \u2014 hot-reloading, DevTools, a wider window, and Flask's live debugger! It's so I can fix YOUR problems FASTER! You don't need to touch it! In fact, **DON'T TOUCH IT!** Just run `npm start` like a normal person and leave Dev Mode to the professionals!"
+**👔 Support**: "Dev Mode is `npm run dev`! It gives ME — the developer — hot-reloading, DevTools, a wider window, and Flask's live debugger! It's so I can fix YOUR problems FASTER! You don't need to touch it! In fact, **DON'T TOUCH IT!** Just run `npm start` like a normal person and leave Dev Mode to the professionals!"
+
+### **36. 💅 "The donut chart looks like it's spinning green juice! Is it trying to hypnotize me?"**
+**👔 Support**: "IT'S A **30% ALPHA COMPLETION SWIRL**! You hit your OJT hours, and the app is CELEBRATING your existence! It specifically stays contained on the Chart's Area so it doesn't bleed all over the dashboard like a spilled energy drink! **BASK IN THE GLORY OF YOUR ACCOMPLISHMENT AND STOP COMPLAINING!**"
+
+### **37. 💅 "What are 'Extra Hours'? Is the app telling me to work for free?"**
+**👔 Support**: "If you keep working AFTER you finish your required hours, it logs them as EXTRA HOURS right under the Expected End date! Maybe you're an overachiever, maybe you're just bad at math and don't know when to stop! Either way, **THE APP TRACKS IT SO YOUR BOSS CAN SEE YOU HAVE NO SOCIAL LIFE!**"
+
+### **38. 💅 "The dashboard is showing 'penalties' and 'remaining time' on the left side now. Are you trying to stress me out?"**
+**👔 Support**: "YES! If a ruleset is active, you get a beautiful new Penalty Card right on the sidebar! It's there to remind you of the consequences of your actions in REAL-TIME! We even scale the buttons dynamically so they don't fall off the screen! It's transparency and responsive design, you absolute walnut! **DON'T LIKE SEEING PENALTIES? DON'T BE LATE!**"
 
 ---
 
