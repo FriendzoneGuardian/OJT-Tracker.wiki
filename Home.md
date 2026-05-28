@@ -41,4 +41,4 @@ Or manually:
 - **Lazy Mode**: Double-click `run.bat`.
 
 ---
-*Version: 1.10.2 "Daily Limit Cap" | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*
+*Version: 1.11.0 "Transmutation Integration" | [FriendzoneGuardian](https://github.com/FriendzoneGuardian)*

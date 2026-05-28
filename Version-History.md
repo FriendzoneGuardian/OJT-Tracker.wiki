@@ -2,7 +2,19 @@
 
 This page documents the evolution of the **OJT-Tracker**, from its humble SQL beginnings to the professional **Temporal Archives** suite.
 
-## [v1.10.2] Daily Hours Cap Fix 🎯 **(Latest)**
+## [v1.11.0] Transmutation Integration 🔮 **(Latest)**
+**Release Date**: May 28, 2026
+
+Introduced dynamic company ruleset integration on the dashboard sidebar and enhanced the transmutation engine layout to track net rendered hours.
+
+- **Dashboard Ruleset Integration**: Displays total penalties/deductions and net remaining hours (Left hours + Penalties) in a custom, responsive red glassmorphism card directly in the sidebar when a ruleset is active.
+- **Sleek Dynamic Resizing**: Engineered a fluid CSS transition system that monitors completion and active ruleset states to compact spacing and scale down the circular progress donut. This saves up to 168px of height and prevents sidebar buttons from overflowing off-screen.
+- **Transmute Modal Enhancement**: Upgraded the total deductions card to a side-by-side 2-column grid showing both "Total Deductions" and "Net Rendered" time, fully synchronized with the user's selected time format (Decimal, H+M, etc.).
+- **Zero-Lag Cache Loading**: Populates the transmute modal immediately on open using cached backend statistics, offering instant response times.
+
+---
+
+## [v1.10.2] Daily Hours Cap Fix 🎯
 **Release Date**: May 22, 2026
 
 Critical fix to resolve the discrepancy between the app's logged hours and HR's calculations by strictly capping standard shifts.
